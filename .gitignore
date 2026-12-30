@@ -1,0 +1,17 @@
+# Runtime state: never commit manuscript data, account credentials or logs.
+/works/
+/data/
+*.dpapi
+client_secret*.json
+credentials*.json
+*token*.json
+*.mvle
+*.log
+*.bak
+*.tmp
+*.zip
+/.vs/
+/.idea/
+/.vscode/
+Thumbs.db
+Desktop.ini
